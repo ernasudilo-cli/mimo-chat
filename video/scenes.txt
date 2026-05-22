@@ -1,0 +1,17 @@
+file 'frames/scene_01_title.png'
+duration 18
+file 'frames/scene_02_problem.png'
+duration 18
+file 'frames/scene_03_solution.png'
+duration 18
+file 'frames/scene_04_architecture.png'
+duration 18
+file 'frames/scene_05_reasoning.png'
+duration 18
+file 'frames/scene_06_demo.png'
+duration 18
+file 'frames/scene_07_stats.png'
+duration 18
+file 'frames/scene_08_cta.png'
+duration 18
+file 'frames/scene_08_cta.png'
